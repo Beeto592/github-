@@ -1,0 +1,19 @@
+from pathlib import Path
+import imageio.v3 as iio
+
+images_dir = Path(r"C:\Users\hadid\Desktop\New folder\New folder (2)\images")  # ← exact folder name here
+files = sorted([*images_dir.glob("*.png"), *images_dir.glob("*.jpg"), *images_dir.glob("*.jpeg")])
+
+print("Looking in:", images_dir)
+print("Found:", [f.name for f in files])
+if not files:
+    raise FileNotFoundError("❌ No images found — check folder name and path")
+
+images = [iio.imread(f) for f in files]
+iio.imwrite(images_dir.parent / "output.gif", images, duration=0.2, loop=0)
+print("✅ Done")
+
+
+
+
+

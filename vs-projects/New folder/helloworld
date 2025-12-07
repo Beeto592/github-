@@ -1,0 +1,14 @@
+
+import wikipedia  # Import the wikipedia package
+
+# Ask the user for a search topic
+topic = input("Enter a topic to search on Wikipedia: ")
+
+# Fetch the summary
+summary = wikipedia.summary(topic)
+
+# Print the result
+print("\nHere's a summary about", topic, ":\n")
+print(summary)
+
+

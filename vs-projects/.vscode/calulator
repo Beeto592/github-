@@ -1,0 +1,26 @@
+print('====================')
+print('Rock Paper Scissors')
+print('====================')
+import random
+
+print('1) ✊')
+print('2) ✋')
+print('3) ✌️')
+player=int(input('choose a number:'))
+
+options=['Rock','Paper','scissors']
+computer=random.choice(options)
+
+print('player chose', player)
+print('computer chose', computer)
+
+if player==1 and computer==3 :
+ print('player wins')
+elif player==3 and computer==2:
+ print('player wins')
+elif player==2 and computer==1:
+ print('player wins')
+else:
+ print('computer wins')
+      
+         
